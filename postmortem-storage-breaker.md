@@ -110,7 +110,7 @@ curl -s http://127.0.0.1/health
 
 ### Long term solution
 
-**Create the IAM roles for storage breaker app to upload the log files to S3 bucket**
+**Create the IAM roles for storage breaker app to upload the log files to S3 bucket for log rotation log-term solution**
 ![IAM Role outputs](./images/output5.png)
 
 ![IAM Role outputs](./images/output6.png)
